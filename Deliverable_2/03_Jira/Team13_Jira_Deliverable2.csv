@@ -1,0 +1,15 @@
+Issue Key,Issue Type,Summary,Assignee,Start date,Due date,Status,Parent
+GTF-12,Epic,Deliverable 2: User Stories and Use Cases,Nader Fayed,2026-11-01,2026-11-05,Done,
+GTF-13,Task,Run the role-play elicitation session and write its summary,Mariam Elmohandess,2026-11-01,2026-11-01,Done,GTF-12
+GTF-14,Task,Write the 12 user stories (at least 2 per stakeholder category),Mariam Elmohandess,2026-11-01,2026-11-02,Done,GTF-12
+GTF-15,Task,Write Given-When-Then acceptance criteria,Mariam Elmohandess,2026-11-02,2026-11-03,Done,GTF-12
+GTF-16,Task,INVEST evaluation and story refinements,Mariam Elmohandess,2026-11-03,2026-11-03,Done,GTF-12
+GTF-17,Task,Identify external events with the checklist,Jannah Abdelaziz,2026-11-01,2026-11-02,Done,GTF-12
+GTF-18,Task,Identify temporal and state events,Jannah Abdelaziz,2026-11-02,2026-11-02,Done,GTF-12
+GTF-19,Task,Apply the Perfect Technology Assumption,Jannah Abdelaziz,2026-11-02,2026-11-03,Done,GTF-12
+GTF-20,Task,Build the Event-Use Case table,Jannah Abdelaziz,2026-11-03,2026-11-03,Done,GTF-12
+GTF-21,Task,Write the brief use case descriptions,Jannah Abdelaziz,2026-11-03,2026-11-04,Done,GTF-12
+GTF-22,Task,Model the use case diagram in StarUML,Nader Fayed,2026-11-03,2026-11-04,Done,GTF-12
+GTF-23,Task,"Cross-check table, descriptions and diagram",Nader Fayed,2026-11-04,2026-11-04,Done,GTF-12
+GTF-24,Task,Update the Jira timeline and the GitHub repository,Nader Fayed,2026-11-01,2026-11-04,Done,GTF-12
+GTF-25,Task,"Compile the technical report, ZIP the UML files, submit on Canvas",Nader Fayed,2026-11-04,2026-11-05,Done,GTF-12
