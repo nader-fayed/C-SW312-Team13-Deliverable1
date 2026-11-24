@@ -18871,6 +18871,19 @@
 									"subViews": [
 										{
 											"_type": "LabelView",
+											"_id": "AAAAAAGiDiTh+wp0ZWc=",
+											"_parent": {
+												"$ref": "AAAAAAGiDhTi/bBPW44="
+											},
+											"font": "Arial;13;0",
+											"parentStyle": true,
+											"left": 30,
+											"top": 300,
+											"width": 180,
+											"height": 13
+										},
+										{
+											"_type": "LabelView",
 											"_id": "AAAAAAGiDiH9hunEV4U=",
 											"_parent": {
 												"$ref": "AAAAAAGiDhTi/bBPW44="
@@ -19087,6 +19100,19 @@
 										"$ref": "AAAAAAGiDhTjcrBs4so="
 									},
 									"subViews": [
+										{
+											"_type": "LabelView",
+											"_id": "AAAAAAGiDiTh/AqFlXk=",
+											"_parent": {
+												"$ref": "AAAAAAGiDhTjcrBukNE="
+											},
+											"font": "Arial;13;0",
+											"parentStyle": true,
+											"left": 30,
+											"top": 430,
+											"width": 180,
+											"height": 13
+										},
 										{
 											"_type": "LabelView",
 											"_id": "AAAAAAGiDiH9hunUab4=",
@@ -19307,6 +19333,19 @@
 									"subViews": [
 										{
 											"_type": "LabelView",
+											"_id": "AAAAAAGiDiTh/AqWwv8=",
+											"_parent": {
+												"$ref": "AAAAAAGiDhTkDbCN2Nk="
+											},
+											"font": "Arial;13;0",
+											"parentStyle": true,
+											"left": 30,
+											"top": 550,
+											"width": 180,
+											"height": 13
+										},
+										{
+											"_type": "LabelView",
 											"_id": "AAAAAAGiDiH9hunku7c=",
 											"_parent": {
 												"$ref": "AAAAAAGiDhTkDbCN2Nk="
@@ -19476,6 +19515,19 @@
 										"$ref": "AAAAAAGiDhTkcrCgue0="
 									},
 									"subViews": [
+										{
+											"_type": "LabelView",
+											"_id": "AAAAAAGiDiTh/AqkWT8=",
+											"_parent": {
+												"$ref": "AAAAAAGiDhTkcrCiwWI="
+											},
+											"font": "Arial;13;0",
+											"parentStyle": true,
+											"left": 1390,
+											"top": 550,
+											"width": 180,
+											"height": 13
+										},
 										{
 											"_type": "LabelView",
 											"_id": "AAAAAAGiDiH9hunxa5Y=",
@@ -19649,6 +19701,19 @@
 									"subViews": [
 										{
 											"_type": "LabelView",
+											"_id": "AAAAAAGiDiTh/Aqy8nc=",
+											"_parent": {
+												"$ref": "AAAAAAGiDhTk3rC392c="
+											},
+											"font": "Arial;13;0",
+											"parentStyle": true,
+											"left": 1390,
+											"top": 430,
+											"width": 180,
+											"height": 13
+										},
+										{
+											"_type": "LabelView",
 											"_id": "AAAAAAGiDiH9h+n+GtY=",
 											"_parent": {
 												"$ref": "AAAAAAGiDhTk3rC392c="
@@ -19818,6 +19883,19 @@
 										"$ref": "AAAAAAGiDhTlNbDKTBI="
 									},
 									"subViews": [
+										{
+											"_type": "LabelView",
+											"_id": "AAAAAAGiDiTh/QrAzag=",
+											"_parent": {
+												"$ref": "AAAAAAGiDhTlNbDMI3U="
+											},
+											"font": "Arial;13;0",
+											"parentStyle": true,
+											"left": 1390,
+											"top": 300,
+											"width": 180,
+											"height": 13
+										},
 										{
 											"_type": "LabelView",
 											"_id": "AAAAAAGiDiH9h+oLlgk=",
@@ -20038,6 +20116,19 @@
 									"subViews": [
 										{
 											"_type": "LabelView",
+											"_id": "AAAAAAGiDiTh/QrRvac=",
+											"_parent": {
+												"$ref": "AAAAAAGiDhTltbDruPM="
+											},
+											"font": "Arial;13;0",
+											"parentStyle": true,
+											"left": 660,
+											"top": 795,
+											"width": 280,
+											"height": 13
+										},
+										{
+											"_type": "LabelView",
 											"_id": "AAAAAAGiDiH9h+obeZo=",
 											"_parent": {
 												"$ref": "AAAAAAGiDhTltbDruPM="
@@ -20207,6 +20298,19 @@
 										"$ref": "AAAAAAGiDhTl9LD+E1w="
 									},
 									"subViews": [
+										{
+											"_type": "LabelView",
+											"_id": "AAAAAAGiDiTh/QrfIm0=",
+											"_parent": {
+												"$ref": "AAAAAAGiDhTl9LEAqEc="
+											},
+											"font": "Arial;13;0",
+											"parentStyle": true,
+											"left": 650,
+											"top": 65,
+											"width": 280,
+											"height": 13
+										},
 										{
 											"_type": "LabelView",
 											"_id": "AAAAAAGiDiH9h+oo3bE=",
