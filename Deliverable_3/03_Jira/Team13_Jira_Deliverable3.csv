@@ -1,20 +1,19 @@
 Issue Key,Issue Type,Summary,Assignee,Start date,Due date,Status,Parent
 GTF-26,Epic,"Deliverable 3: Domain and Behavioural Models, SRS",Nader Fayed,2026-11-22,2026-12-03,In Progress,
-GTF-27,Task,"Extract the noun list from the case study, D1 and D2",Jannah Abdelaziz,2026-11-22,2026-11-22,In Progress,GTF-26
-GTF-28,Task,Classify nouns and choose the domain classes,Jannah Abdelaziz,2026-11-23,2026-11-23,In Progress,GTF-26
-GTF-29,Task,Model the domain class diagram in StarUML,Jannah Abdelaziz,2026-11-23,2026-11-24,In Progress,GTF-26
-GTF-30,Task,Batch state machine (SM-1),Jannah Abdelaziz,2026-11-24,2026-11-25,In Progress,GTF-26
-GTF-31,Task,"Activity diagram AD-2 and SSD-3, SSD-4",Jannah Abdelaziz,2026-11-25,2026-11-26,In Progress,GTF-26
+GTF-27,Task,"Extract the noun list from the case study, D1 and D2",Jannah Abdelaziz,2026-11-22,2026-11-22,Done,GTF-26
+GTF-28,Task,Classify nouns and choose the domain classes,Jannah Abdelaziz,2026-11-23,2026-11-23,Done,GTF-26
+GTF-29,Task,Model the domain class diagram in StarUML,Jannah Abdelaziz,2026-11-23,2026-11-24,Done,GTF-26
+GTF-30,Task,Batch state machine (SM-1),Jannah Abdelaziz,2026-11-24,2026-11-25,Done,GTF-26
+GTF-31,Task,"Activity diagram AD-2 and SSD-3, SSD-4",Jannah Abdelaziz,2026-11-25,2026-11-26,Done,GTF-26
 GTF-32,Task,Build the CRUD matrix,Nader Fayed,2026-11-22,2026-11-22,Done,GTF-26
 GTF-33,Task,Analyse the matrix and refine the use case list,Nader Fayed,2026-11-22,2026-11-23,Done,GTF-26
 GTF-34,Task,Update the use case diagram in StarUML,Nader Fayed,2026-11-23,2026-11-23,Done,GTF-26
 GTF-35,Task,Climate Alert state machine (SM-2),Nader Fayed,2026-11-23,2026-11-24,Done,GTF-26
 GTF-36,Task,"Activity diagram AD-1 and SSD-1, SSD-2",Nader Fayed,2026-11-24,2026-11-24,Done,GTF-26
-GTF-37,Task,Assemble Report 1,Nader Fayed,2026-11-25,2026-11-26,In Progress,GTF-26
-GTF-38,Task,SRS sections 1 to 8 (purpose to product scope),Mariam Elmohandess,2026-11-22,2026-11-23,In Progress,GTF-26
-GTF-39,Task,Functional requirement shells,Mariam Elmohandess,2026-11-23,2026-11-24,In Progress,GTF-26
-GTF-40,Task,Non-functional requirements and sections 18 to 27,Mariam Elmohandess,2026-11-24,2026-11-25,In Progress,GTF-26
-GTF-41,Task,"Activity diagram AD-3 and SSD-5, SSD-6",Mariam Elmohandess,2026-11-25,2026-11-26,In Progress,GTF-26
-GTF-43,Task,"SRS: all Volere v20 subsections, snow cards, work context diagram",Mariam Elmohandess,2026-11-24,2026-11-26,In Progress,GTF-26
-GTF-44,Task,Team contributions section in both reports,Nader Fayed,2026-11-24,2026-11-25,In Progress,GTF-26
+GTF-37,Task,Assemble Report 1,Nader Fayed,2026-11-25,2026-11-26,Done,GTF-26
+GTF-38,Task,SRS sections 1 to 8 (purpose to product scope),Mariam Elmohandess,2026-11-22,2026-11-23,Done,GTF-26
+GTF-39,Task,Functional requirement shells,Mariam Elmohandess,2026-11-23,2026-11-24,Done,GTF-26
+GTF-40,Task,Non-functional requirement snow cards (Sections 10 to 17),Mariam Elmohandess,2026-11-24,2026-11-25,Done,GTF-26
+GTF-41,Task,"Activity diagram AD-3 and SSD-5, SSD-6",Mariam Elmohandess,2026-11-25,2026-11-26,Done,GTF-26
+GTF-44,Task,Team contributions section in both reports,Nader Fayed,2026-11-24,2026-11-25,Done,GTF-26
 GTF-42,Task,"Update Jira and GitHub, package and submit on Canvas",Nader Fayed,2026-11-26,2026-12-03,In Progress,GTF-26
