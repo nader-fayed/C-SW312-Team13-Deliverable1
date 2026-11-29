@@ -7048,6 +7048,7 @@
 							"top": 479.6666666666667,
 							"width": 370,
 							"height": 46.00000000000006,
+							"showProperty": false,
 							"nameCompartment": {
 								"$ref": "AAAAA6eaa07bf9be87caec4f"
 							},
@@ -58928,6 +58929,7 @@
 									"_parent": {
 										"$ref": "AAAAAAGiIjRNLwqSvZo="
 									},
+									"name": "Capacity Result",
 									"interactionOperator": "alt",
 									"operands": [
 										{
@@ -58945,6 +58947,7 @@
 											"_parent": {
 												"$ref": "AAAAAAGiIjROOgriA/Q="
 											},
+											"name": "Not Enough Shelves",
 											"guard": "not enough shelves"
 										}
 									]
@@ -58955,6 +58958,7 @@
 									"_parent": {
 										"$ref": "AAAAAAGiIjRNLwqSvZo="
 									},
+									"name": "Order Accepted",
 									"interactionOperator": "opt",
 									"operands": [
 										{
@@ -58974,6 +58978,7 @@
 									"_parent": {
 										"$ref": "AAAAAAGiIjRNLwqSvZo="
 									},
+									"name": "Counter-offer Answer",
 									"interactionOperator": "alt",
 									"operands": [
 										{
@@ -58991,6 +58996,7 @@
 											"_parent": {
 												"$ref": "AAAAAAGiIjROjgsY19g="
 											},
+											"name": "Customer Declines",
 											"guard": "customer declines"
 										}
 									]
@@ -61074,6 +61080,7 @@
 									"_parent": {
 										"$ref": "AAAAAAGiIjRRbwv7XBM="
 									},
+									"name": "Tray Loop",
 									"interactionOperator": "loop",
 									"operands": [
 										{
@@ -61093,6 +61100,7 @@
 									"_parent": {
 										"$ref": "AAAAAAGiIjRRbwv7XBM="
 									},
+									"name": "Scan Check",
 									"interactionOperator": "alt",
 									"operands": [
 										{
@@ -61110,6 +61118,7 @@
 											"_parent": {
 												"$ref": "AAAAAAGiIjRSogxivek="
 											},
+											"name": "Batch Isolated",
 											"guard": "batch is Isolated"
 										},
 										{
@@ -61118,6 +61127,7 @@
 											"_parent": {
 												"$ref": "AAAAAAGiIjRSogxivek="
 											},
+											"name": "Scan Accepted",
 											"guard": "scan accepted"
 										}
 									]
@@ -61128,6 +61138,7 @@
 									"_parent": {
 										"$ref": "AAAAAAGiIjRRbwv7XBM="
 									},
+									"name": "Weight Check",
 									"interactionOperator": "opt",
 									"operands": [
 										{
@@ -61147,6 +61158,7 @@
 									"_parent": {
 										"$ref": "AAAAAAGiIjRRbwv7XBM="
 									},
+									"name": "Batch Harvested",
 									"interactionOperator": "opt",
 									"operands": [
 										{
@@ -63287,6 +63299,7 @@
 									"_parent": {
 										"$ref": "AAAAAAGiIjRUzA18pYw="
 									},
+									"name": "Treatment Decision",
 									"interactionOperator": "alt",
 									"operands": [
 										{
@@ -63304,6 +63317,7 @@
 											"_parent": {
 												"$ref": "AAAAAAGiIjRWNA3rN80="
 											},
+											"name": "Destroy",
 											"guard": "decision = Destroy"
 										}
 									]
@@ -63314,6 +63328,7 @@
 									"_parent": {
 										"$ref": "AAAAAAGiIjRUzA18pYw="
 									},
+									"name": "Affected Orders",
 									"interactionOperator": "alt",
 									"operands": [
 										{
@@ -63331,6 +63346,7 @@
 											"_parent": {
 												"$ref": "AAAAAAGiIjRWXQ4KHGU="
 											},
+											"name": "No Order Affected",
 											"guard": "no standing order affected"
 										}
 									]
@@ -64814,6 +64830,7 @@
 									"_parent": {
 										"$ref": "AAAAAAGiIjRYew8BhDw="
 									},
+									"name": "Code Type",
 									"interactionOperator": "alt",
 									"operands": [
 										{
@@ -64831,6 +64848,7 @@
 											"_parent": {
 												"$ref": "AAAAAAGiIjRZjw9R+Lo="
 											},
+											"name": "Package Code",
 											"guard": "package code"
 										},
 										{
@@ -64839,6 +64857,7 @@
 											"_parent": {
 												"$ref": "AAAAAAGiIjRZjw9R+Lo="
 											},
+											"name": "Batch or Shelf Code",
 											"guard": "batch or shelf code"
 										}
 									]
@@ -64849,6 +64868,7 @@
 									"_parent": {
 										"$ref": "AAAAAAGiIjRYew8BhDw="
 									},
+									"name": "Recall List",
 									"interactionOperator": "opt",
 									"operands": [
 										{
@@ -66664,6 +66684,7 @@
 									"_parent": {
 										"$ref": "AAAAAAGiIjRbGhATams="
 									},
+									"name": "Budget Decision",
 									"interactionOperator": "alt",
 									"operands": [
 										{
@@ -66681,6 +66702,7 @@
 											"_parent": {
 												"$ref": "AAAAAAGiIjRckhCC7I8="
 											},
+											"name": "Slow Batches",
 											"guard": "slow batches"
 										}
 									]
@@ -66691,6 +66713,7 @@
 									"_parent": {
 										"$ref": "AAAAAAGiIjRbGhATams="
 									},
+									"name": "Batch Loop",
 									"interactionOperator": "loop",
 									"operands": [
 										{
@@ -66710,6 +66733,7 @@
 									"_parent": {
 										"$ref": "AAAAAAGiIjRbGhATams="
 									},
+									"name": "Late Order Warning",
 									"interactionOperator": "opt",
 									"operands": [
 										{
@@ -68333,6 +68357,7 @@
 									"_parent": {
 										"$ref": "AAAAAAGiIjRejhFo5aQ="
 									},
+									"name": "Approval Decision",
 									"interactionOperator": "alt",
 									"operands": [
 										{
@@ -68350,6 +68375,7 @@
 											"_parent": {
 												"$ref": "AAAAAAGiIjRflhG1UM4="
 											},
+											"name": "Reject",
 											"guard": "reject"
 										}
 									]
@@ -68360,6 +68386,7 @@
 									"_parent": {
 										"$ref": "AAAAAAGiIjRejhFo5aQ="
 									},
+									"name": "Weekly Cap Check",
 									"interactionOperator": "alt",
 									"operands": [
 										{
@@ -68377,6 +68404,7 @@
 											"_parent": {
 												"$ref": "AAAAAAGiIjRfxxHU2f4="
 											},
+											"name": "Within Cap",
 											"guard": "within the cap"
 										}
 									]
