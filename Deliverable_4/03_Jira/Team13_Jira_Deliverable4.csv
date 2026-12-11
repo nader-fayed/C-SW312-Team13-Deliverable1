@@ -1,0 +1,16 @@
+Issue Key,Issue Type,Summary,Assignee,Start date,Due date,Status,Parent
+GTF-45,Epic,Deliverable 4: User Interface Design,Nader Fayed,2026-12-04,2026-12-12,Done,
+GTF-46,Task,"Identify the user interfaces of the five core use cases (UC-01/02, UC-10, UC-15, UC-19, UC-33)",Nader Fayed,2026-12-04,2026-12-05,Done,GTF-45
+GTF-47,Task,"Menu categorisation table: task type, frequency of use and user roles",Nader Fayed,2026-12-05,2026-12-06,Done,GTF-45
+GTF-48,Task,"Menu design: hierarchy, structure, navigation flow and justification",Nader Fayed,2026-12-06,2026-12-07,Done,GTF-45
+GTF-49,Task,Storyboards for UC-01/02 and UC-15,Nader Fayed,2026-12-06,2026-12-08,Done,GTF-45
+GTF-50,Task,Storyboards for UC-10 and UC-19,Jannah Abdelaziz,2026-12-06,2026-12-08,Done,GTF-45
+GTF-51,Task,Storyboard for UC-33,Mariam Elmohandess,2026-12-06,2026-12-08,Done,GTF-45
+GTF-52,Task,"Visual identity and shared Figma components (colours, typography, buttons, icons, navigation)",Mariam Elmohandess,2026-12-07,2026-12-08,Done,GTF-45
+GTF-53,Task,Figma screens for UC-01/02 and UC-15,Nader Fayed,2026-12-08,2026-12-10,Done,GTF-45
+GTF-54,Task,Figma screens for UC-10 and UC-19,Jannah Abdelaziz,2026-12-08,2026-12-10,Done,GTF-45
+GTF-55,Task,Figma screens for UC-33,Mariam Elmohandess,2026-12-08,2026-12-10,Done,GTF-45
+GTF-56,Task,"UI/UX principles applied in the screens (Chapter 8, slides 9 to 27)",Mariam Elmohandess,2026-12-10,2026-12-11,Done,GTF-45
+GTF-57,Task,"Consistency and traceability matrix (use cases, diagrams, interfaces, menu, storyboards, screens)",Jannah Abdelaziz,2026-12-10,2026-12-11,Done,GTF-45
+GTF-58,Task,Update the Jira timeline and the GitHub repository,Nader Fayed,2026-12-04,2026-12-12,Done,GTF-45
+GTF-59,Task,"Consolidated report, Figma, Jira and GitHub links, Canvas submission",Nader Fayed,2026-12-11,2026-12-12,Done,GTF-45
