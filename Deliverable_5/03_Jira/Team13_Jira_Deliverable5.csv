@@ -1,0 +1,20 @@
+Issue Key,Issue Type,Summary,Assignee,Start date,Due date,Status,Parent
+GTF-60,Epic,Deliverable 5: Object-Oriented Design and Implementation,Nader Fayed,2026-12-11,2026-12-18,In Progress,
+GTF-61,Task,"Part I.1: Classify all 39 use cases (simple, moderately complex, complex) with justification",Jannah Abdelaziz,2026-12-11,2026-12-11,Done,GTF-60
+GTF-62,Task,"Part I.2: Select four simple, four moderately complex and four complex use cases",Nader Fayed,2026-12-11,2026-12-12,Done,GTF-60
+GTF-63,Task,Part I.3: UC-02 with UC-01 first-cut partition and multilayer sequence diagrams,Nader Fayed,2026-12-12,2026-12-13,Done,GTF-60
+GTF-64,Task,Part I.3: UC-10 first-cut partition and communication diagram,Nader Fayed,2026-12-13,2026-12-14,Done,GTF-60
+GTF-65,Task,Part I.3: UC-13 and UC-14 first-cut partitions and CRC cards,Nader Fayed,2026-12-14,2026-12-14,Done,GTF-60
+GTF-66,Task,Part I.3: UC-19 and UC-15 first-cut partitions and multilayer sequence diagrams,Jannah Abdelaziz,2026-12-12,2026-12-13,Done,GTF-60
+GTF-67,Task,Part I.3: UC-12 communication diagram and UC-38 CRC cards with their partitions,Jannah Abdelaziz,2026-12-13,2026-12-14,Done,GTF-60
+GTF-68,Task,Part I.3: UC-33 first-cut partition and multilayer sequence diagram,Mariam Elmohandess,2026-12-12,2026-12-13,Done,GTF-60
+GTF-69,Task,Part I.3: UC-08 and UC-32 communication diagrams and UC-39 CRC cards with their partitions,Mariam Elmohandess,2026-12-13,2026-12-14,Done,GTF-60
+GTF-70,Task,Part I.4: Final Design Class Diagram integrating the 12 partitions,Nader Fayed,2026-12-15,2026-12-15,Done,GTF-60
+GTF-71,Task,Part I.5: Package Diagram of the three-layered architecture,Nader Fayed,2026-12-15,2026-12-16,Done,GTF-60
+GTF-72,Task,Part II.1: Model-to-code transformation of the Final Design Class Diagram (walking skeleton),Mariam Elmohandess,2026-12-15,2026-12-15,Done,GTF-60
+GTF-73,Task,Part II.2: SQL Server database tables and demo data,Mariam Elmohandess,2026-12-15,2026-12-16,Done,GTF-60
+GTF-74,Task,"Part II.2: Implement UC-02 with UC-01 in the view, domain and data access layers",Nader Fayed,2026-12-16,2026-12-17,Done,GTF-60
+GTF-75,Task,"Part II.2: Implement UC-19 in the view, domain and data access layers",Jannah Abdelaziz,2026-12-16,2026-12-17,Done,GTF-60
+GTF-76,Task,Part II.3: Design-to-implementation consistency (traceability table and tests),Jannah Abdelaziz,2026-12-17,2026-12-18,Done,GTF-60
+GTF-77,Task,Part III: Update the Jira timeline and allocate the tasks,Nader Fayed,2026-12-17,2026-12-17,Done,GTF-60
+GTF-78,Task,Part III: Technical report and GitHub repository,Nader Fayed,2026-12-17,2026-12-18,In Progress,GTF-60

@@ -1,0 +1,19 @@
+TableName RowsNow
+--------- -------
+OrderInquiry 2
+StandingOrder 2
+StandingOrderShelf 3
+Delivery 3
+Status Shelves
+------ -------
+Available 26
+Occupied 10
+Sanitize 4
+InquiryNo Qty StartDate Outcome LaterStartDate MaxQtyFromStart DeclineReason
+--------- --- --------- ------- -------------- --------------- -------------
+87 48 2026-09-01 Accepted NULL NULL NULL
+112 48 2026-09-01 Accepted NULL NULL NULL
+OrderNo Qty DeliveryDay StartDate RecipientNo InquiryNo
+------- --- ----------- --------- ----------- ---------
+87 18 Thursday 2026-09-04 1 87
+112 24 Tuesday 2026-09-01 2 112

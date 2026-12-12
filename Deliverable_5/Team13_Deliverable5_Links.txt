@@ -1,0 +1,4 @@
+Team 13, Project 10: Vertical Farm Operations (Green Tower Farms). Deliverable 5: Object-Oriented Design and Implementation.
+
+Jira timeline (epic GTF-60): https://naderfayed166.atlassian.net/jira/software/projects/GTF/boards/2/timeline
+GitHub repository (main branch): https://github.com/nader-fayed/C-SW312-Team13-Deliverable1
