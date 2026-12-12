@@ -1,5 +1,5 @@
 Issue Key,Issue Type,Summary,Assignee,Start date,Due date,Status,Parent
-GTF-60,Epic,Deliverable 5: Object-Oriented Design and Implementation,Nader Fayed,2026-12-11,2026-12-18,In Progress,
+GTF-60,Epic,Deliverable 5: Object-Oriented Design and Implementation,Nader Fayed,2026-12-11,2026-12-18,Done,
 GTF-61,Task,"Part I.1: Classify all 39 use cases (simple, moderately complex, complex) with justification",Jannah Abdelaziz,2026-12-11,2026-12-11,Done,GTF-60
 GTF-62,Task,"Part I.2: Select four simple, four moderately complex and four complex use cases",Nader Fayed,2026-12-11,2026-12-12,Done,GTF-60
 GTF-63,Task,Part I.3: UC-02 with UC-01 first-cut partition and multilayer sequence diagrams,Nader Fayed,2026-12-12,2026-12-13,Done,GTF-60
@@ -17,4 +17,4 @@ GTF-74,Task,"Part II.2: Implement UC-02 with UC-01 in the view, domain and data 
 GTF-75,Task,"Part II.2: Implement UC-19 in the view, domain and data access layers",Jannah Abdelaziz,2026-12-16,2026-12-17,Done,GTF-60
 GTF-76,Task,Part II.3: Design-to-implementation consistency (traceability table and tests),Jannah Abdelaziz,2026-12-17,2026-12-18,Done,GTF-60
 GTF-77,Task,Part III: Update the Jira timeline and allocate the tasks,Nader Fayed,2026-12-17,2026-12-17,Done,GTF-60
-GTF-78,Task,Part III: Technical report and GitHub repository,Nader Fayed,2026-12-17,2026-12-18,In Progress,GTF-60
+GTF-78,Task,Part III: Technical report and GitHub repository,Nader Fayed,2026-12-17,2026-12-18,Done,GTF-60
